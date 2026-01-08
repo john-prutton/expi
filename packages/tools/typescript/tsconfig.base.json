@@ -1,0 +1,19 @@
+{
+	"compilerOptions": {
+		"strict": true,
+		"module": "NodeNext",
+		"target": "ESNext",
+
+		"emitDeclarationOnly": false,
+		"esModuleInterop": true,
+		"forceConsistentCasingInFileNames": true,
+		"isolatedModules": true,
+		"moduleResolution": "NodeNext",
+		"resolveJsonModule": true,
+		"skipLibCheck": true,
+		"declaration": true,
+		"sourceMap": true,
+		"declarationMap": true
+	},
+	"types": ["vitest/globals"]
+}

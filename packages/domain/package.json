@@ -1,0 +1,22 @@
+{
+	"name": "@repo/domain",
+	"scripts": {
+		"dev": "nodemon --watch ./src/ --ext ts --exec \"pnpm build\"",
+		"build": "tsc && tsc-alias",
+		"clean": "rm -rf ./dist/",
+		"lint": "eslint .",
+		"test": "vitest run"
+	},
+	"exports": {
+		"./*": {
+			"types": "./dist/*.d.ts",
+			"import": "./dist/*.js",
+			"require": "./dist/*.js"
+		}
+	},
+	"devDependencies": {
+		"@repo-tools/eslint": "workspace:^",
+		"@repo-tools/typescript": "workspace:^",
+		"@repo-tools/vitest": "workspace:^"
+	}
+}

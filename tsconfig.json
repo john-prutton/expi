@@ -1,0 +1,3 @@
+{
+	"extends": "@repo-tools/typescript/tsconfig.base.json"
+}

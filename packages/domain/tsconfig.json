@@ -1,0 +1,10 @@
+{
+	"extends": "@repo-tools/typescript/tsconfig.base.json",
+	"compilerOptions": {
+		"rootDir": "./src",
+		"outDir": "./dist",
+		"paths": {
+			"@/*": ["./src/*"]
+		}
+	}
+}

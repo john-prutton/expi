@@ -1,0 +1,28 @@
+{
+	"name": "expi",
+	"version": "alpha0.0.1",
+	"scripts": {
+		"dev": "turbo run dev --ui tui",
+		"build": "turbo run build --ui tui",
+		"clean": "turbo run clean --ui tui",
+		"lint": "turbo run lint --ui tui",
+		"test": "turbo run test --ui tui"
+	},
+	"packageManager": "pnpm@10.27.0",
+	"devDependencies": {
+		"@effect/vitest": "^0.27.0",
+		"@ianvs/prettier-plugin-sort-imports": "^4.7.0",
+		"@repo-tools/typescript": "workspace:^",
+		"@types/node": "^24",
+		"eslint": "^9.39.2",
+		"nodemon": "^3.1.11",
+		"prettier": "^3.7.4",
+		"tsc-alias": "^1.8.16",
+		"turbo": "^2.7.3",
+		"typescript": "^5.9.3",
+		"vitest": "^4.0.16"
+	},
+	"dependencies": {
+		"effect": "^3.19.14"
+	}
+}

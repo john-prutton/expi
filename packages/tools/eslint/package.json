@@ -1,0 +1,8 @@
+{
+	"name": "@repo-tools/eslint",
+	"main": "index.js",
+	"devDependencies": {
+		"@typescript-eslint/eslint-plugin": "^8.52.0",
+		"@typescript-eslint/parser": "^8.52.0"
+	}
+}

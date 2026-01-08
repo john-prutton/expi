@@ -1,0 +1,26 @@
+{
+	"$schema": "https://turbo.build/schema.json",
+	"tasks": {
+		"build": {
+			"passThroughEnv": ["*"],
+			"dependsOn": ["^build"],
+			"outputs": ["dist/", "build/"]
+		},
+		"dev": {
+			"persistent": true,
+			"cache": false,
+			"passThroughEnv": ["*"]
+		},
+		"clean": {
+			"persistent": false,
+			"cache": false
+		},
+		"lint": {
+			"dependsOn": ["^lint"]
+		},
+		"test": {
+			"cache": true,
+			"dependsOn": ["^build", "^test"]
+		}
+	}
+}
